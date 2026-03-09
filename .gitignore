@@ -1,0 +1,17 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+collision_demo
+
+# Generated benchmark and visualization outputs
+performance_data.csv
+outputs/*.png
+outputs/*.csv
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
